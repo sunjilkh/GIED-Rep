@@ -1,0 +1,11 @@
+# Core metadata generation
+Pillow>=10.0.0
+
+# Split generation and notebook dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# ResNet50 Colab notebook (install in Colab; listed here for reference)
+# tensorflow>=2.14.0
+# torch>=2.0.0  # if using PyTorch variant

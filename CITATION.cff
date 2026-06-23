@@ -1,0 +1,23 @@
+# GitHub / Zenodo citation metadata — update before release
+cff-version: 1.2.0
+title: "GIED: code for metadata generation and technical validation"
+message: "If you use this software, please cite it using these metadata."
+authors:
+  - family-names: "[Corresponding author surname]"
+    given-names: "[Given name]"
+repository-code: "https://github.com/[username]/gied-code"
+license: MIT
+version: 1.0.0
+date-released: 2026-06-19
+keywords:
+  - gastrointestinal endoscopy
+  - medical imaging
+  - dataset
+  - deep learning
+  - ResNet50
+preferred-citation:
+  type: article
+  title: "Gastrointestinal endoscopy images across six diagnostic classes from a Bangladeshi hospital"
+  journal: Scientific Data
+  year: 2026
+  notes: "in press"

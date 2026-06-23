@@ -1,0 +1,12 @@
+{
+  "source_notebook": "C:\\Users\\sunzi\\Downloads\\Gastric Data Paper\\GIED_Raw_ResNet50_Colab.ipynb",
+  "test_accuracy_pct": 83.73,
+  "test_macro_f1_pct": 81.19,
+  "test_cwf1_pct": 83.82,
+  "test_cancer_recall_pct": 90.0,
+  "best_val_macro_f1": 0.8188,
+  "early_stop_epoch": 46,
+  "n_epochs_logged": 46,
+  "best_val_macro_f1_epoch": 34,
+  "best_val_macro_f1_from_log": 0.8188
+}

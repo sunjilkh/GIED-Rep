@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Model weights and large outputs (regenerate from notebooks)
+*.pth
+*.h5
+*.keras
+*.ckpt
+
+# Dataset images — NOT distributed via this code repo
+Gastric DataSet/
+GIED_release/
+*.jpg
+*.jpeg
+*.png
+!example_results/**/*.png
+
+# Colab scratch
+/content/

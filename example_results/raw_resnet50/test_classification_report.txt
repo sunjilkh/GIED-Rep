@@ -1,0 +1,21 @@
+========== RAW HOLDOUT TEST ==========
+Accuracy     : 83.73%
+Macro-F1     : 81.19%
+CWF1         : 83.82%
+Cancer recall: 90.00%
+
+              precision    recall  f1-score   support
+
+      Cancer       0.87      0.90      0.89        60
+        Gerd       0.77      0.81      0.79       150
+ Gerd Normal       0.75      0.82      0.78       170
+       Polyp       0.75      0.85      0.80       144
+Polyp Normal       0.92      0.86      0.89       535
+        Spot       0.83      0.65      0.73        66
+
+    accuracy                           0.84      1125
+   macro avg       0.81      0.82      0.81      1125
+weighted avg       0.84      0.84      0.84      1125
+
+Saved: /content/_raw_resnet50/ResNet50_RawMeta_B32_E50_seed42_results.json
+Download from Files panel: gied_raw_resnet50/
